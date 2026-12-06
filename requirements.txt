@@ -1,0 +1,8 @@
+# Abhängigkeiten für schachfoto.py
+# Installation: pip install -r requirements.txt
+
+# Merkmalsberechnung und Nächster-Nachbar-Klassifikation der Felder
+numpy>=1.24
+
+# Laden, Drehen (EXIF) und Skalieren der Brettfotos; Image.Resampling gibt es erst ab 9.1
+Pillow>=9.1

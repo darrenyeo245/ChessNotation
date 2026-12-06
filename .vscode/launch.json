@@ -1,0 +1,37 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "schachfoto: Testbrett erkennen",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/schachfoto.py",
+            "args": ["testdaten/brett_test.jpg", "testdaten/training"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "schachfoto: eigenes Foto wählen",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/schachfoto.py",
+            "args": ["${input:foto}", "${input:training}"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "foto",
+            "type": "promptString",
+            "description": "Pfad zum Brettfoto",
+            "default": "testdaten/brett_test.jpg"
+        },
+        {
+            "id": "training",
+            "type": "promptString",
+            "description": "Ordner mit Trainingsfotos und .fen-Dateien",
+            "default": "testdaten/training"
+        }
+    ]
+}
